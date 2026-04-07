@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',system-ui,-apple-system;
+  background:#f7f8fa;
+  color:#111827;
+}
+
+/* Layout container */
+.page-container{
+  max-width:1280px;
+  margin:auto;
+  padding:32px 24px;
+}
+
+/* Card */
+.card{
+  background:white;
+  border:1px solid #e5e7eb;
+  border-radius:14px;
+  padding:20px;
+  transition:all .2s ease;
+}
+
+.card-hover:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* section spacing */
+.section{
+  margin-top:40px;
+}
+
+/* headings */
+.section-title{
+  font-size:18px;
+  font-weight:600;
+}
+
+/* grid */
+.item-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:20px;
+}
